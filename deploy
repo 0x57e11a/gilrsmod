@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+
+cp target/debug/libgilrsmod.so ~/.local/share/Steam/steamapps/common/GarrysMod/garrysmod/lua/bin/gmcl_xinput_linux64.dll

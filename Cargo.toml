@@ -1,0 +1,18 @@
+[package]
+version = "0.0.1"
+name = "gilrsmod"
+description = "garrysmod-xinput but linux"
+readme = "README.md"
+
+authors = ["0x57e11a"]
+repository = "https://codeberg.org/0x57e11a/gilrsmod"
+license = "MIT"
+
+edition = "2024"
+rust-version = "1.85"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+gmod = { version = "17.0.0", features = ["gmcl"] }
