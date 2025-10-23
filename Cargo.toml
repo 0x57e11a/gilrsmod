@@ -1,7 +1,7 @@
 [package]
 version = "0.0.1"
 name = "gilrsmod"
-description = "garrysmod-xinput but linux"
+description = "garrysmod-xinput but linux. and also a complete lie. :3"
 readme = "README.md"
 
 authors = ["0x57e11a"]
@@ -15,4 +15,7 @@ rust-version = "1.85"
 crate-type = ["cdylib"]
 
 [dependencies]
+arrayvec = "0.7.6"
+bitflags = "2.10.0"
+gilrs = "0.11.0"
 gmod = { version = "17.0.0", features = ["gmcl"] }

@@ -1,5 +1,9 @@
 { pkgs, lib, config, inputs, ... }: rec {
-	packages = with pkgs; [ git ];
+	packages = with pkgs; [
+		git
+		# pkg-config
+		udev
+	];
 
 	env.LD_LIBRARY_PATH = "${lib.makeLibraryPath packages}";
 
